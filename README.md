@@ -1,5 +1,7 @@
 # TicketNow
 
+**Português** · [English](README.en.md)
+
 Catálogo de eventos e carrinho demonstrativo de ingressos, desenvolvido por Kauã Chaves com HTML, CSS, JavaScript e Node.js. O projeto preserva a identidade visual original e separa interface, regras de domínio e integração com a API.
 
 > **Projeto de portfólio. Não vende, reserva, cobra ou emite ingressos. Não solicita cartão, CPF, telefone ou e-mail.**
